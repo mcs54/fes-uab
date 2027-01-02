@@ -10,7 +10,6 @@
 # Entrada de prova, "Sensor de tensió actiu\n".
 # llegir_missatge ha de retornar el mateix text amb el salt final.
 # Cas límit, el missatge "" es recupera com "".
-from multiprocessing import Value
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
